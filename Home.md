@@ -1,0 +1,1 @@
+This wiki contains all information regarding module development with the Player Template.
